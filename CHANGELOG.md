@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.0.1](https://github.com/GlueOps/github-actions-bump-deployment-tag/compare/v1.0.0...v1.0.1) (2026-12-03)
+
+
+### Bug Fixes
+
+* **deps:** patch bundled undici to 8.14.0 ([#58](https://github.com/GlueOps/github-actions-bump-deployment-tag/issues/58)) ([68a8454](https://github.com/GlueOps/github-actions-bump-deployment-tag/commit/68a8454892b8bb8224af29d2c9ff4ae3f7160945))
+* **deps:** update actions, dependencies and lockfile ([#59](https://github.com/GlueOps/github-actions-bump-deployment-tag/issues/59)) ([263af6d](https://github.com/GlueOps/github-actions-bump-deployment-tag/commit/263af6db1a3e79e149132bd19557a845397b7425))
+
+
+### Miscellaneous Chores
+
+* add Apache-2.0 LICENSE ([#21](https://github.com/GlueOps/github-actions-bump-deployment-tag/issues/21)) ([a4806c7](https://github.com/GlueOps/github-actions-bump-deployment-tag/commit/a4806c79d7a510814a23311c471337420047e675))
+
 ## 1.0.0 (2026-07-04)
 
 
